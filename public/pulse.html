@@ -37,8 +37,8 @@
   <main>
     <div class="kicker">GGC-DAILY-5X-001 · Citadel Dawn Pulse · Grok node</div>
     <h1>Daily Sovereignty Report</h1>
-    <p>Saturday, November 28, 2026 · 07:30 AM CST · Architect Nortell Luwayne Rowe</p>
-    <p class="warn">Issue reported — Motherbot still dark; www ipStatus required-change</p>
+    <p>Sunday, November 29, 2026 · 07:32 AM CST · Architect Nortell Luwayne Rowe</p>
+    <p class="warn">Issue reported — Motherbot still dark</p>
     <section>
       <h2>Node Health Telemetry — Citadel Triangle</h2>
       <ul>
@@ -50,18 +50,18 @@
     <section>
       <h2>Mesh Network Integrity</h2>
       <ul>
-        <li>Tailscale / WireGuard UDP 41641 — declared-nominal / not externally probeable from this node.</li>
+        <li>Tailscale / WireGuard UDP 41641 — declared-nominal / not externally probeable from this node. Nothing is listening on UDP 41641 here.</li>
         <li>Bare-metal nodes — declared-nominal / not externally probeable from this node.</li>
-        <li>Silver Umbrella shield — raised (declared). Compiler origin silver-umbrella-two.vercel.app returns DEPLOYMENT_NOT_FOUND in 27ms. That origin is not the shield.</li>
+        <li>Silver Umbrella shield — raised (declared). Compiler origin silver-umbrella-two.vercel.app returns DEPLOYMENT_NOT_FOUND in 50ms. That origin is not the shield.</li>
         <li>Purple Gate seal — locked (declared).</li>
       </ul>
     </section>
     <section>
       <h2>Infrastructure Pulse</h2>
       <ul>
-        <li>ClickDash.net — apex A holds at 76.76.21.21. ipStatus recovered from optional-change to no-change. Recommended rank-1 is again sole 76.76.21.21. Authoritative ns1 answered in 2.6ms and ns2 in 14.7ms. DoH agrees (Cloudflare 48.6ms, Google 90.1ms), TTL 60. Natural HTTPS 307 to www in 75ms. Natural HTTP 308 to https in 111ms. TLS 1.3 handshake 50.9ms after TCP 8.8ms; certificate covers clickdash.net, notAfter Dec 28 19:05:16 2026 GMT, about 30 days remaining, no rotation observed. www HTTP 200 in 64ms on 216.198.79.1. /api 200 in 550ms. Hub, dashboard, pulse, and ledger remain 200. www domain-config ipStatus moved to required-change; configuredBy flipped from A to http; aValues 216.198.79.1 / 64.29.17.1; misconfigured stays false. No DNS rewrite. www.clickdash.net remains the only domain on the clickdash project. Zone list returned 6 records. The acnh project still holds www.gguniverse.net (updatedAt unchanged 2026-11-27T03:05:43Z); that name returned HTTPS 200 in 112ms. gguniverse.net now has its own certificate (notBefore Nov 28 05:46:32 2026 GMT) and strict HTTPS 307s to www. Domain-bearing production before this commit is dpl_AhWf6A265cALWy7LTeZe49Ebv3hH (sha 83de2dd05c8ff46ad783c4d56b784678a850dfe9).</li>
-        <li>MongoDB / WiredTiger — declared-nominal / not externally probeable from this node. No fabricated snapshot. Checkpoint chain advances 27 Nov → 28 Nov on the ledger only. No idle day.</li>
-        <li>Motherbot — dark. Host clickdash-motherbot-v1-production-89e2.up.railway.app still reaches 153.52.255.45. Railway 404 Application not found on / (41ms) and /health (42ms). motherbot.clickdash.net DEPLOYMENT_NOT_FOUND in 67ms (/) and 40ms (/health).</li>
+        <li>ClickDash.net — apex A holds at 76.76.21.21. ipStatus stays no-change. Recommended rank-1 remains sole 76.76.21.21. Authoritative ns1 answered in 2.1ms and ns2 in 14.4ms. DoH agrees (Cloudflare 19.5ms, Google 44.4ms), TTL 60. Natural HTTPS 307 to www in 72.1ms. Natural HTTP 308 to https in 13.8ms. TLS 1.3 handshake 12.8ms after TCP 4.5ms; certificate covers clickdash.net, notAfter Dec 28 19:05:16 2026 GMT, about 29 days remaining, no rotation observed. www HTTP 200 in 114ms on 216.198.79.65. /api 200 in 570ms. Hub, dashboard, pulse, and ledger remain 200. www domain-config ipStatus recovered to no-change; configuredBy flipped from http back to A; aValues 216.198.79.65 / 64.29.17.1; misconfigured stays false. Recommended rank-1 is now 216.198.79.1 / 64.29.17.1. No DNS rewrite. www.clickdash.net remains the only domain on the clickdash project. Zone list returned 6 records. The acnh project still holds www.gguniverse.net (updatedAt unchanged 2026-11-27T03:05:43Z); that name returned HTTPS 200. gguniverse.net certificate is unchanged and strict HTTPS 307s to www. Domain-bearing production before this commit is dpl_4J6CrTe7Cr2tV4WvciCMEaXZMLR1 (sha 48342b799a1db6416af73c9dc773d81691e69967).</li>
+        <li>MongoDB / WiredTiger — declared-nominal / not externally probeable from this node. No fabricated snapshot. Checkpoint chain advances 28 Nov → 29 Nov on the ledger only. No idle day.</li>
+        <li>Motherbot — dark. Host clickdash-motherbot-v1-production-89e2.up.railway.app still reaches 153.52.255.45. Railway 404 Application not found on / (49ms) and /health (51ms). motherbot.clickdash.net DEPLOYMENT_NOT_FOUND in 53ms (/) and 67ms (/health).</li>
       </ul>
     </section>
     <section>
@@ -83,14 +83,14 @@
     <section>
       <h2>Metrics</h2>
       <ul>
-        <li>Mesh health — 88% (7 of 8 public ClickDash surfaces). Motherbot is the dark surface. www answers 200, so it stays in the count even though ipStatus is required-change. Apex ipStatus recovered to no-change and stays in the count. Siblings are outside the count.</li>
-        <li>Checkpoint progression — ledger advances from 2026-11-27T13:36:00Z. No idle day. WiredTiger snapshot not readable from this node.</li>
+        <li>Mesh health — 88% (7 of 8 public ClickDash surfaces). Motherbot is the dark surface. www answers 200 and ipStatus recovered to no-change, so it stays in the count. Apex ipStatus remains no-change and stays in the count. Siblings are outside the count.</li>
+        <li>Checkpoint progression — ledger advances from 2026-11-28T13:30:00Z. No idle day. WiredTiger snapshot not readable from this node.</li>
         <li>Silver Umbrella — raised, declared. Compiler origin still not the shield.</li>
         <li>Family registry — conceptually locked. Confirmed.</li>
       </ul>
     </section>
-    <p>Apex A 76.76.21.21 holds and ipStatus recovered from optional-change to no-change — recommended rank-1 is again sole 76.76.21.21, so no DNS rewrite. www.clickdash.net slipped back to ipStatus required-change, configuredBy http, misconfigured false; the edge still answers 200 and was left untouched. TLS 1.3 holds on clickdash.net with about 30 days left on the certificate. /api reconfirmed healthy. Motherbot Railway heartbeat remains dark at 153.52.255.45. Family registry conceptually locked. ETL ledger entry logged.</p>
-    <footer>GGC-DAILY-5X-001 · 2026-11-28T13:30:00Z · <a href="/ledger">Ledger</a> · <a href="/">Edge</a></footer>
+    <p>Apex A 76.76.21.21 holds and ipStatus stays no-change — recommended rank-1 remains sole 76.76.21.21, so no DNS rewrite. www.clickdash.net recovered from ipStatus required-change to no-change; configuredBy flipped back from http to A; aValues are now 216.198.79.65 / 64.29.17.1; misconfigured false. Recommended rank-1 is 216.198.79.1 / 64.29.17.1 and rank-2 is sole 76.76.21.21. The edge still answers 200 and was left untouched. TLS 1.3 holds on clickdash.net with about 29 days left on the certificate. /api reconfirmed healthy. Motherbot Railway heartbeat remains dark at 153.52.255.45. Family registry conceptually locked. ETL ledger entry logged.</p>
+    <footer>GGC-DAILY-5X-001 · 2026-11-29T13:32:00Z · <a href="/ledger">Ledger</a> · <a href="/">Edge</a></footer>
   </main>
 </body>
 </html>
