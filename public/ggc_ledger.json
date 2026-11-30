@@ -1,39 +1,44 @@
 {
-  "id": "GGC-DAILY-5X-001::2026-11-29T13:32:00Z",
+  "id": "GGC-DAILY-5X-001::2026-11-30T13:41:00Z",
   "automationId": "GGC-DAILY-5X-001",
   "type": "citadel_dawn_pulse",
-  "issuedAt": "2026-11-29T13:32:00Z",
-  "local": "Sunday, November 29, 2026 · 07:32 AM CST",
+  "issuedAt": "2026-11-30T13:41:00Z",
+  "local": "Monday, November 30, 2026 \u00b7 07:41 AM CST",
   "zone": "America/Chicago",
   "architect": "Nortell Luwayne Rowe",
   "node": "Grok",
   "status": "issue_reported",
-  "frequency": "5X · 1.500",
+  "frequency": "5X \u00b7 1.500",
   "meshHealthPct": 88,
   "silverUmbrella": "raised-declared",
   "purpleGate": "sealed-declared",
   "familyRegistry": "conceptually-locked",
   "priorPulse": {
-    "id": "GGC-DAILY-5X-001::2026-11-28T13:30:00Z",
+    "id": "GGC-DAILY-5X-001::2026-11-29T13:32:00Z",
     "status": "issue_reported",
-    "note": "Apex A holds at 76.76.21.21; ipStatus recovered to no-change; www ipStatus required-change (configuredBy http); API healthy; Motherbot still dark; acnh holds www.gguniverse.net"
+    "note": "Apex A holds at 76.76.21.21; ipStatus no-change; www ipStatus recovered to no-change (configuredBy A); API healthy; Motherbot still dark; acnh holds www.gguniverse.net"
   },
   "observations": {
-    "clickdashApex": "Holds at 76.76.21.21. Recommendation remains sole rank-1. Authoritative UDP: ns1.vercel-dns.com (198.51.44.13) A 76.76.21.21 TTL 60 in 2.1ms; ns2.vercel-dns.com (198.51.45.13) same answer in 14.4ms. DoH A agrees: Cloudflare 19.5ms TTL 60, Google 44.4ms TTL 60. Natural HTTPS 307 to https://www.clickdash.net/ in 72.1ms (remote 76.76.21.21); an earlier follow-redirect in the same window was 145.1ms. Natural HTTP 308 to https://clickdash.net/ in 13.8ms. TLS 1.3 (TLS_AES_128_GCM_SHA256) handshake 12.8ms after TCP 4.5ms; certificate CN *.clickdash.net covers clickdash.net, notBefore Sep 29 19:05:17 2026 GMT, notAfter Dec 28 19:05:16 2026 GMT (about 29 days remaining; no rotation observed). Domain config configuredBy A, aValues [76.76.21.21], ipStatus no-change (holds after 28 Nov recovery from optional-change), misconfigured false. Recommended IPv4 rank-1 remains sole 76.76.21.21. No rewrite this pulse. Apex is not attached as a project domain. The clickdash project domain list still contains only www.clickdash.net (verified, updatedAt still 2026-11-23T03:20:09Z). Project record updatedAt is 2026-11-28T13:32:37Z. The A record still 307s.",
-    "clickdashWww": "200 OK in 114ms (4289 bytes, cache HIT). An instrumented probe landed 216.198.79.65 (TCP 2.4ms, TLS 55.7ms). Body is the 28 Nov edge note (issued 2026-11-28T13:30:00Z) until this commit. Domain-bearing production before this commit is dpl_4J6CrTe7Cr2tV4WvciCMEaXZMLR1 on prj_0M3NGvrogAxAQC38jLYPqEg96jYf (sha 48342b799a1db6416af73c9dc773d81691e69967, READY, created 2026-11-28T13:32:25Z). www.clickdash.net remains attached to that clickdash project (verified, no redirect, updatedAt 2026-11-23T03:20:09Z). Domain-config configuredBy A (was http on 28 Nov), aValues 216.198.79.65 / 64.29.17.1 (was 216.198.79.1 / 64.29.17.1), ipStatus no-change (was required-change), misconfigured false. Recommended IPv4 rank-1 is now 216.198.79.1 / 64.29.17.1; rank-2 is sole 76.76.21.21. Recommended CNAME rank-1 is 6e02f7092f5d980b.vercel-dns-017.com. Authoritative anycast: ns1 64.29.17.1 / 216.198.79.65 in 2.4ms; ns2 64.29.17.65 / 216.198.79.1 in 14.1ms; TTL 1800. DoH: Cloudflare 216.198.79.65 / 64.29.17.1 in 16.1ms; Google 64.29.17.1 / 216.198.79.65 in 37.7ms. Anycast spread only. No www rewrite. Left untouched because ipStatus is no-change, misconfigured is false, and the edge still answers 200.",
-    "clickdashApi": "200 OK. Instrumented probe 570ms (1405 bytes, no-store, MISS). A later read in the same window was 57ms (1408 bytes; timestamp length moves the body). Handler reconfirmed healthy. Embedded lastPulse still 2026-11-28T13:30:00Z before this commit. /api/status remains FUNCTION_INVOCATION_FAILED (792ms) and is not the pulse handler.",
-    "clickdashHub": "200 OK in 60ms (947 bytes). Byte length unchanged — still the static hub.",
-    "clickdashDashboard": "200 OK in 90ms (3048 bytes). Body is the 28 Nov dashboard until this commit.",
-    "clickdashPulse": "200 OK in 49ms (7006 bytes). Body is the 28 Nov report until this commit.",
-    "clickdashLedger": "/ledger 200 OK in 20ms (16170 bytes, serves /ggc_ledger.json); /ggc_ledger.json 200 OK in 23ms (16170 bytes). Content id still 2026-11-28T13:30:00Z until this pulse.",
-    "motherbot": "Connects to 153.52.255.45 (unchanged). Host HTTPS / 404 Application not found in 49ms and /health in 51ms, both with x-railway-fallback true, server railway-hikari. Direct IP HTTPS also 404 Application not found (certificate is not valid for the bare IP; an unverified peek confirms the Railway fallback body). motherbot.clickdash.net DEPLOYMENT_NOT_FOUND in 53ms (/) and 67ms (/health).",
-    "silverUmbrellaApp": "silver-umbrella-two.vercel.app DEPLOYMENT_NOT_FOUND in 50ms — shield remains declared-raised; compiler origin is not the shield. DNS this window: Cloudflare DoH 64.29.17.131 / 216.198.79.131 in 15.8ms; Google DoH 64.29.17.67 / 216.198.79.67 in 16.9ms; TTL 300. Anycast spread only.",
-    "siblings": "fig-dash.net NXDOMAIN (Cloudflare DoH 16.5ms, Google DoH 21.3ms). tacticcore.tech NXDOMAIN (Cloudflare DoH 27.2ms, Google DoH 30.6ms). gguniverse.net A remains 76.76.21.21 TTL 300 (Cloudflare DoH 41.4ms, Google DoH 33.5ms). Certificate unchanged: CN gguniverse.net, notBefore Nov 28 05:46:32 2026 GMT, notAfter Feb 26 05:46:31 2027 GMT, SAN DNS:gguniverse.net; HTTPS 307 to https://www.gguniverse.net/ in 116ms. HTTP 308 to https in 48.8ms. www.gguniverse.net remains on the acnh project prj_hDkZDlWqCEcybBYCX0hMNPtcBhdf (verified, updatedAt still 2026-11-27T03:05:43Z). Certificate CN www.gguniverse.net, notBefore Nov 27 02:07:18 2026 GMT, notAfter Feb 25 02:07:17 2027 GMT. HTTPS 200 in 169ms (remote 76.76.21.142); HTTP 308 in 67.6ms. DoH anycast: Cloudflare 76.76.21.123 / 66.33.60.35 in 25.6ms; Google 66.33.60.67 / 76.76.21.98 in 88.9ms; TTL 300. Body is the same 28 Nov ClickDash edge note until this commit. Wildcard names api.clickdash.net and heartbeat.clickdash.net also DEPLOYMENT_NOT_FOUND (about 67ms and 70ms). gguniverse.net.clickdash.net still returns DEPLOYMENT_NOT_FOUND (about 130ms). Not counted in the ClickDash 8-surface mesh. No zone rewrite.",
-    "checkpoint": "Origin last pulse 2026-11-28T13:30:00Z. 2026-11-28.json is present. Cadence continues 2026-11-29 with no idle day. MongoDB/WiredTiger declared-nominal / not externally probeable from this node. No snapshot id fetched. Ledger chain advances one entry.",
-    "dnsWrite": "No write this pulse. Zone record list was readable (6 records): apex A 76.76.21.21 TTL 60 (rec_cd56c9fd40f087178e544223), TXT replit-verify, wildcard ALIAS cname.vercel-dns-017.com., and three CAA issue rows. No stored www A record. Apex domain-config ipStatus remains no-change; recommended rank-1 remains sole 76.76.21.21; misconfigured remains false. Left untouched. www domain-config ipStatus recovered from required-change to no-change, configuredBy A (was http), aValues 216.198.79.65 / 64.29.17.1, recommended rank-1 216.198.79.1 / 64.29.17.1, misconfigured false. Also left untouched — edge still 200. A DNS rewrite was not applied."
+    "clickdashApex": "Holds at 76.76.21.21. Recommendation remains sole rank-1. Authoritative UDP: ns1.vercel-dns.com (198.51.44.13) A 76.76.21.21 TTL 60 in 2.2ms; ns2.vercel-dns.com (198.51.45.13) same answer in 14.5ms. DoH A agrees: Cloudflare 61.8ms TTL 60, Google 61.2ms TTL 60. Natural HTTPS 307 to https://www.clickdash.net/ in 130.7ms (remote 76.76.21.21); an earlier header probe in the same window was 118.7ms. Natural HTTP 308 to https://clickdash.net/ in 60.6ms. TLS 1.3 (TLS_AES_128_GCM_SHA256) handshake 64.1ms after TCP 4.2ms; certificate CN *.clickdash.net covers clickdash.net, notBefore Sep 29 19:05:17 2026 GMT, notAfter Dec 28 19:05:16 2026 GMT (about 28 days remaining; no rotation observed). Domain config configuredBy A, aValues [76.76.21.21], ipStatus no-change (holds), misconfigured false. Recommended IPv4 rank-1 remains sole 76.76.21.21. No rewrite this pulse. Apex is not attached as a project domain. The clickdash project domain list still contains only www.clickdash.net (verified, updatedAt still 2026-11-23T03:20:09Z). Apex-scoped project domains also include gguniverse.net.clickdash.net on prj_Rw8VXxkYevh22LHN7jSVZaPgMKSH (verified, updatedAt 2026-11-23T03:08:36Z); it is not on the clickdash project. Project record updatedAt is 2026-11-29T13:33:37Z. The A record still 307s.",
+    "clickdashWww": "200 OK in 91.7ms (4204 bytes, cache HIT, age 86820). An instrumented probe landed 64.29.17.65 (TCP 2.4ms, TLS 6.8ms). A resolver on this node also returned 216.198.79.1 / 216.198.79.65. Body is the 29 Nov edge note (issued 2026-11-29T13:32:00Z) until this commit. Domain-bearing production before this commit is dpl_B3ZsEn8FuP7Hk8axUfMMVkiZ4kAV on prj_0M3NGvrogAxAQC38jLYPqEg96jYf (sha 2177ed832c0383e338cce4d2cac3da9d97823723, READY, created 2026-11-29T13:33:15Z). www.clickdash.net remains attached to that clickdash project (verified, no redirect, updatedAt 2026-11-23T03:20:09Z). Domain-config configuredBy A (holds; was http on 28 Nov, recovered 29 Nov), aValues 64.29.17.1 / 216.198.79.65 (unchanged), ipStatus no-change (holds), misconfigured false. Recommended IPv4 rank-1 remains 216.198.79.1 / 64.29.17.1; rank-2 remains sole 76.76.21.21. Recommended CNAME rank-1 remains 6e02f7092f5d980b.vercel-dns-017.com. Authoritative anycast: ns1 216.198.79.65 / 216.198.79.1 in 3.6ms; ns2 216.198.79.1 / 64.29.17.1 in 14.5ms; TTL 1800. DoH: Cloudflare 64.29.17.65 / 216.198.79.65 in 46.7ms; Google 64.29.17.1 / 216.198.79.65 in 68.8ms, matching configured aValues. Anycast spread only. No www rewrite. Left untouched because ipStatus is no-change, misconfigured is false, and the edge still answers 200.",
+    "clickdashApi": "200 OK. Instrumented probe 637.4ms (1446 bytes, no-store, MISS). Later reads in the same window were 149.6ms and 95.6ms (both 1446 bytes, MISS). Handler reconfirmed healthy. Embedded lastPulse still 2026-11-29T13:32:00Z before this commit. /api/status remains FUNCTION_INVOCATION_FAILED (690.3ms) and is not the pulse handler.",
+    "clickdashHub": "200 OK in 102.4ms (947 bytes, cache HIT, age 105). Byte length unchanged \u2014 still the static hub.",
+    "clickdashDashboard": "200 OK in 103.5ms (3015 bytes, cache HIT, age 86754). Body is the 29 Nov dashboard until this commit.",
+    "clickdashPulse": "200 OK in 113.9ms (7119 bytes, cache HIT, age 86755). Body is the 29 Nov report until this commit.",
+    "clickdashLedger": "/ledger 200 OK in 52.8ms (16709 bytes, cache HIT, serves /ggc_ledger.json); /ggc_ledger.json 200 OK in 67.9ms (16709 bytes, cache HIT). Content id still 2026-11-29T13:32:00Z until this pulse.",
+    "motherbot": "Connects to 153.52.255.45 (unchanged). Host HTTPS / 404 Application not found in 62.9ms and /health in 41.7ms, both with x-railway-fallback true, server railway-hikari. Direct IP HTTPS was not accepted: certificate is not valid for the bare IP. motherbot.clickdash.net DEPLOYMENT_NOT_FOUND in 116.1ms (/) and 101.1ms (/health).",
+    "silverUmbrellaApp": "silver-umbrella-two.vercel.app DEPLOYMENT_NOT_FOUND in 55.8ms \u2014 shield remains declared-raised; compiler origin is not the shield. DNS this window: Cloudflare DoH 216.198.79.131 / 64.29.17.131 in 42.6ms; Google DoH the same pair in 50.9ms; TTL 300. Anycast spread only.",
+    "siblings": "fig-dash.net NXDOMAIN (Cloudflare DoH 49.4ms, Google DoH 48.7ms). tacticcore.tech NXDOMAIN (Cloudflare DoH 42.0ms, Google DoH 59.6ms). gguniverse.net A remains 76.76.21.21 TTL 300 (Cloudflare DoH 45.6ms, Google DoH 53.3ms). Certificate unchanged: CN gguniverse.net, notBefore Nov 28 05:46:32 2026 GMT, notAfter Feb 26 05:46:31 2027 GMT, SAN DNS:gguniverse.net; HTTPS 307 to https://www.gguniverse.net/ in 114.5ms. HTTP 308 to https in 12.2ms. www.gguniverse.net remains on the acnh project prj_hDkZDlWqCEcybBYCX0hMNPtcBhdf (verified, updatedAt still 2026-11-27T03:05:43Z). Certificate CN www.gguniverse.net, notBefore Nov 27 02:07:18 2026 GMT, notAfter Feb 25 02:07:17 2027 GMT. HTTPS 200 in 143.3ms (4204 bytes, cache HIT, remote 66.33.60.35); HTTP 308 in 11.4ms. DoH anycast: Cloudflare 76.76.21.93 / 66.33.60.194 in 60.3ms; Google 76.76.21.98 / 66.33.60.67 in 73.6ms; TTL 300. Body is the same 29 Nov ClickDash edge note until this commit. Wildcard names api.clickdash.net and heartbeat.clickdash.net also DEPLOYMENT_NOT_FOUND (145.8ms and 76.3ms). gguniverse.net.clickdash.net still returns DEPLOYMENT_NOT_FOUND (141.0ms). Not counted in the ClickDash 8-surface mesh. No zone rewrite.",
+    "checkpoint": "Origin last pulse 2026-11-29T13:32:00Z. 2026-11-29.json is present. Cadence continues 2026-11-30 with no idle day. MongoDB/WiredTiger declared-nominal / not externally probeable from this node. No snapshot id fetched. Ledger chain advances one entry.",
+    "dnsWrite": "No write this pulse. Zone record list was readable (6 records): apex A 76.76.21.21 TTL 60 (rec_cd56c9fd40f087178e544223), TXT replit-verify, wildcard ALIAS cname.vercel-dns-017.com., and three CAA issue rows. No stored www A record. Apex domain-config ipStatus remains no-change; recommended rank-1 remains sole 76.76.21.21; misconfigured remains false. Left untouched. www domain-config ipStatus remains no-change, configuredBy A (holds), aValues 64.29.17.1 / 216.198.79.65 (unchanged), recommended rank-1 216.198.79.1 / 64.29.17.1, misconfigured false. Also left untouched \u2014 edge still 200. A DNS rewrite was not applied."
   },
-  "verdict": "Apex A 76.76.21.21 holds and ipStatus stays no-change — recommended rank-1 remains sole 76.76.21.21, so no DNS rewrite. www.clickdash.net recovered from ipStatus required-change to no-change; configuredBy flipped back from http to A; aValues are now 216.198.79.65 / 64.29.17.1; misconfigured false. Recommended rank-1 is 216.198.79.1 / 64.29.17.1 and rank-2 is sole 76.76.21.21. The edge still answers 200 and was left untouched. TLS 1.3 holds on clickdash.net with about 29 days left on the certificate. /api reconfirmed healthy. Motherbot Railway heartbeat remains dark at 153.52.255.45. Family registry conceptually locked. ETL ledger entry logged.",
+  "verdict": "Apex A 76.76.21.21 holds and ipStatus stays no-change \u2014 recommended rank-1 remains sole 76.76.21.21, so no DNS rewrite. www.clickdash.net ipStatus stays no-change; configuredBy remains A; aValues remain 64.29.17.1 / 216.198.79.65; misconfigured false. Recommended rank-1 remains 216.198.79.1 / 64.29.17.1 and rank-2 remains sole 76.76.21.21. Authoritative and DoH answers are anycast spread only. The edge still answers 200 and was left untouched. TLS 1.3 holds on clickdash.net with about 28 days left on the certificate. /api reconfirmed healthy. Motherbot Railway heartbeat remains dark at 153.52.255.45. Family registry conceptually locked. ETL ledger entry logged.",
   "history": [
+    {
+      "id": "GGC-DAILY-5X-001::2026-11-29T13:32:00Z",
+      "status": "issue_reported",
+      "note": "Apex A holds at 76.76.21.21; ipStatus no-change; www ipStatus recovered to no-change (configuredBy A); API healthy; Motherbot still dark; acnh holds www.gguniverse.net"
+    },
     {
       "id": "GGC-DAILY-5X-001::2026-11-28T13:30:00Z",
       "status": "issue_reported",
@@ -227,7 +232,7 @@
     {
       "id": "GGC-DAILY-5X-001::2026-10-08T12:23:00Z",
       "status": "issue_reported",
-      "note": "API healthy; Motherbot dark; cadence resumed after 06–07 Oct idle"
+      "note": "API healthy; Motherbot dark; cadence resumed after 06\u201307 Oct idle"
     },
     {
       "id": "GGC-DAILY-5X-001::2026-10-05T12:48:00Z",
@@ -247,7 +252,7 @@
     {
       "id": "GGC-DAILY-5X-001::2026-10-01T12:17:00Z",
       "status": "issue_reported",
-      "note": "API healthy; Motherbot dark; ledger resumed after 29–30 Sep idle"
+      "note": "API healthy; Motherbot dark; ledger resumed after 29\u201330 Sep idle"
     },
     {
       "id": "GGC-DAILY-5X-001::2026-09-28T12:20:00Z",

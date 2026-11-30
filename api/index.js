@@ -51,6 +51,7 @@
  * Reconfirmed on GGC-DAILY-5X-001 (2026-11-27). Cadence resumes after 26 Nov idle. Apex A holds at 76.76.21.21. ipStatus optional-change; no rewrite. Zone list readable. www domain-config ipStatus stays no-change, configuredBy A, misconfigured false. acnh now holds www.gguniverse.net. Motherbot station unchanged and still dark.
  * Reconfirmed on GGC-DAILY-5X-001 (2026-11-28). Daily cadence continues. Apex A holds at 76.76.21.21. ipStatus recovered to no-change; no rewrite. Zone list readable. www domain-config ipStatus required-change, configuredBy http, misconfigured false. acnh still holds www.gguniverse.net. Motherbot station unchanged and still dark.
  * Reconfirmed on GGC-DAILY-5X-001 (2026-11-29). Daily cadence continues. Apex A holds at 76.76.21.21. ipStatus no-change; no rewrite. Zone list readable. www domain-config ipStatus recovered to no-change, configuredBy A (was http), misconfigured false. acnh still holds www.gguniverse.net. Motherbot station unchanged and still dark.
+ * Reconfirmed on GGC-DAILY-5X-001 (2026-11-30). Daily cadence continues. Apex A holds at 76.76.21.21. ipStatus no-change; no rewrite. Zone list readable. www domain-config ipStatus stays no-change, configuredBy A, misconfigured false. acnh still holds www.gguniverse.net. Motherbot station unchanged and still dark.
  * The prior Express server.listen() binary caused FUNCTION_INVOCATION_FAILED.
  */
 module.exports = function handler(req, res) {
@@ -74,7 +75,7 @@ module.exports = function handler(req, res) {
     governance: "CITADEL_DAWN_PULSE",
     matrix_constant: "5X·1.500",
     frequency: "5X · 1.500",
-    lastPulse: "2026-11-29T13:32:00Z",
+    lastPulse: "2026-11-30T13:41:00Z",
     meshHealthPct: 88,
     silverUmbrella: "raised-declared",
     purpleGate: "sealed-declared",
@@ -82,12 +83,12 @@ module.exports = function handler(req, res) {
     apex: {
       address: "76.76.21.21",
       tls: "ok",
-      note: "Apex A holds at 76.76.21.21 (ttl 60). No rewrite this pulse. Zone list readable (6 records). Natural HTTPS 307 to www in 72.1ms. Natural HTTP 308 to https in 13.8ms. Certificate covers clickdash.net, notAfter Dec 28 2026, about 29 days left. ipStatus no-change (holds). misconfigured false. Recommended rank-1 remains sole 76.76.21.21. www stays on the clickdash project. Domain-config ipStatus no-change (was required-change), configuredBy A (was http), aValues 216.198.79.65 / 64.29.17.1, misconfigured false. Recommended rank-1 is 216.198.79.1 / 64.29.17.1. Edge still 200. No www rewrite.",
+      note: "Apex A holds at 76.76.21.21 (ttl 60). No rewrite this pulse. Zone list readable (6 records). Natural HTTPS 307 to www in 130.7ms. Natural HTTP 308 to https in 60.6ms. Certificate covers clickdash.net, notAfter Dec 28 2026, about 28 days left. ipStatus no-change (holds). misconfigured false. Recommended rank-1 remains sole 76.76.21.21. www stays on the clickdash project. Domain-config ipStatus no-change (holds), configuredBy A, aValues 64.29.17.1 / 216.198.79.65, misconfigured false. Recommended rank-1 remains 216.198.79.1 / 64.29.17.1. Edge still 200. No www rewrite.",
     },
     motherbot: {
       host: "clickdash-motherbot-v1-production-89e2.up.railway.app",
       heartbeat: "dark",
-      note: "Still reaches 153.52.255.45; Railway station 404 Application not found on / (49ms) and /health (51ms); x-railway-fallback true. motherbot.clickdash.net DEPLOYMENT_NOT_FOUND (53ms / and 67ms /health).",
+      note: "Still reaches 153.52.255.45; Railway station 404 Application not found on / (62.9ms) and /health (41.7ms); x-railway-fallback true. motherbot.clickdash.net DEPLOYMENT_NOT_FOUND (116.1ms / and 101.1ms /health).",
     },
     architect: "Nortell Luwayne Rowe",
     issuedBy: "Grok node · Citadel Triangle",
