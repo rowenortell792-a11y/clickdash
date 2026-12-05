@@ -55,6 +55,7 @@
  * Reconfirmed on GGC-DAILY-5X-001 (2026-12-01). Daily cadence continues. Apex A holds at 76.76.21.21. ipStatus no-change; no rewrite. Zone list 403. Certificate rotated, notAfter Feb 28 2027. www domain-config ipStatus required-change, configuredBy http (was A), misconfigured false. acnh still holds www.gguniverse.net. Motherbot station unchanged and still dark.
  * Reconfirmed on GGC-DAILY-5X-001 (2026-12-02). Daily cadence continues. Apex A holds at 76.76.21.21. ipStatus optional-change; no rewrite. Zone list readable (6 records). Certificate unchanged, about 88 days left. www domain-config ipStatus recovered to no-change, configuredBy A (was http), misconfigured false. acnh still holds www.gguniverse.net. Motherbot station unchanged and still dark.
  * Reconfirmed on GGC-DAILY-5X-001 (2026-12-03). Daily cadence continues. Apex A holds at 76.76.21.21. ipStatus recovered to no-change; no rewrite. Zone list 403. Certificate unchanged, about 87 days left. www domain-config ipStatus required-change, configuredBy http (was A), misconfigured false. acnh still holds www.gguniverse.net. Motherbot station unchanged and still dark.
+ * Reconfirmed on GGC-DAILY-5X-001 (2026-12-05). Cadence resumes after 4 Dec idle. Apex A holds at 76.76.21.21. ipStatus optional-change; no rewrite. Zone list readable (6 records). Certificate unchanged, about 85 days left. www domain-config ipStatus recovered to no-change, configuredBy A (was http), misconfigured false. acnh still holds www.gguniverse.net. Motherbot station unchanged and still dark.
  * The prior Express server.listen() binary caused FUNCTION_INVOCATION_FAILED.
  */
 module.exports = function handler(req, res) {
@@ -78,7 +79,7 @@ module.exports = function handler(req, res) {
     governance: "CITADEL_DAWN_PULSE",
     matrix_constant: "5X·1.500",
     frequency: "5X · 1.500",
-    lastPulse: "2026-12-03T14:02:00Z",
+    lastPulse: "2026-12-05T13:42:00Z",
     meshHealthPct: 88,
     silverUmbrella: "raised-declared",
     purpleGate: "sealed-declared",
@@ -86,12 +87,12 @@ module.exports = function handler(req, res) {
     apex: {
       address: "76.76.21.21",
       tls: "ok",
-      note: "Apex A holds at 76.76.21.21. No rewrite this pulse. Zone list 403, not replaced. Natural HTTPS 307 to www (TTFB 13.3ms). Natural HTTP 308 to https in 14.1ms. Certificate unchanged: covers clickdash.net, notBefore Nov 30 22:22:00 2026 GMT, notAfter Feb 28 2027, about 87 days left. ipStatus recovered to no-change (was optional-change). misconfigured false. Recommended rank-1 is now sole 76.76.21.21. www stays on the clickdash project. Domain-config slipped to ipStatus required-change (was no-change), configuredBy http (was A), aValues 64.29.17.65 / 64.29.17.1, misconfigured false. Edge still 200. No www rewrite.",
+      note: "Apex A holds at 76.76.21.21. No rewrite this pulse. Zone list readable (6 records), not replaced. Natural HTTPS 307 to www (TTFB 63.7ms). Natural HTTP 308 to https in 8.1ms. Certificate unchanged: covers clickdash.net, notBefore Nov 30 22:22:00 2026 GMT, notAfter Feb 28 2027, about 85 days left. ipStatus optional-change (was no-change). misconfigured false. Recommended rank-1 is the pair 216.198.79.1 / 64.29.17.1; current A is rank-2. www stays on the clickdash project. Domain-config recovered to ipStatus no-change (was required-change), configuredBy A (was http), aValues 64.29.17.65 / 216.198.79.1, misconfigured false. Edge still 200. No www rewrite.",
     },
     motherbot: {
       host: "clickdash-motherbot-v1-production-89e2.up.railway.app",
       heartbeat: "dark",
-      note: "Still reaches 153.52.255.45; Railway station 404 Application not found on / (16.2ms) and /health (12.3ms); x-railway-fallback true. motherbot.clickdash.net DEPLOYMENT_NOT_FOUND (29.3ms / and 28.5ms /health). Domain-config ipStatus required-change, configuredBy http, aValues 216.198.79.65 / 64.29.17.1, misconfigured false.",
+      note: "Still reaches 153.52.255.45; Railway station 404 Application not found on / (42.5ms) and /health (43.7ms); x-railway-fallback true. motherbot.clickdash.net DEPLOYMENT_NOT_FOUND (52.7ms / and 71.0ms /health). Domain-config recovered to ipStatus no-change, configuredBy A, aValues 216.198.79.1 / 64.29.17.1, misconfigured false. DNS recovery did not restore the station.",
     },
     architect: "Nortell Luwayne Rowe",
     issuedBy: "Grok node · Citadel Triangle",
