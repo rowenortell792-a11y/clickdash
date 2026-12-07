@@ -5,90 +5,31 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>ClickDash — GGC Citadel Routing</title>
   <meta name="description" content="ClickDash.net routing node for GGC Citadel Invisible Core. Dawn Pulse GGC-DAILY-5X-001." />
-  <style>
-    :root {
-      --bg: #07080a;
-      --fg: #e8e9ed;
-      --muted: #8b909a;
-      --line: rgba(232, 233, 237, 0.12);
-      --silver: #c5ccd6;
-      --warn: #c4a574;
-      --ok: #8aa58a;
-    }
-    * { box-sizing: border-box; }
-    html, body { margin: 0; min-height: 100%; background: var(--bg); color: var(--fg); }
-    body {
-      font-family: "IBM Plex Sans", "Segoe UI", system-ui, sans-serif;
-      letter-spacing: 0.01em;
-    }
-    main { max-width: 720px; margin: 0 auto; padding: 48px 24px 80px; }
-    .kicker {
-      font-family: "IBM Plex Mono", ui-monospace, monospace;
-      font-size: 11px;
-      letter-spacing: 0.22em;
-      text-transform: uppercase;
-      color: var(--muted);
-    }
-    h1 {
-      font-weight: 500;
-      font-size: clamp(2rem, 5vw, 3.25rem);
-      letter-spacing: -0.04em;
-      margin: 16px 0 8px;
-      text-wrap: balance;
-    }
-    p { color: var(--muted); line-height: 1.55; max-width: 62ch; text-wrap: pretty; }
-    .status {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      margin: 24px 0;
-      padding: 8px 12px;
-      border: 1px solid var(--line);
-      border-radius: 999px;
-      font-size: 12px;
-      letter-spacing: 0.14em;
-      text-transform: uppercase;
-      color: var(--warn);
-    }
-    .dot { width: 7px; height: 7px; border-radius: 99px; background: var(--warn); }
-    nav { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 32px; }
-    a {
-      color: var(--bg);
-      background: var(--silver);
-      text-decoration: none;
-      padding: 12px 16px;
-      border-radius: 8px;
-      font-size: 13px;
-      font-weight: 500;
-      min-height: 44px;
-      display: inline-flex;
-      align-items: center;
-    }
-    a.ghost {
-      background: transparent;
-      color: var(--fg);
-      border: 1px solid var(--line);
-    }
-    footer {
-      margin-top: 56px;
-      padding-top: 20px;
-      border-top: 1px solid var(--line);
-      font-family: "IBM Plex Mono", ui-monospace, monospace;
-      font-size: 11px;
-      color: var(--muted);
-      letter-spacing: 0.08em;
-      line-height: 1.7;
-    }
-  </style>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet" />
+  <style>
+    :root { --bg:#07080a; --fg:#e8e9ed; --muted:#8b909a; --line:rgba(232,233,237,.12); --silver:#c5ccd6; --warn:#c4a574; }
+    * { box-sizing:border-box; }
+    html, body { margin:0; min-height:100%; background:var(--bg); color:var(--fg); }
+    body { font-family:"IBM Plex Sans","Segoe UI",system-ui,sans-serif; }
+    main { max-width:720px; margin:0 auto; padding:48px 24px 80px; }
+    .kicker { font-family:"IBM Plex Mono",ui-monospace,monospace; font-size:11px; letter-spacing:.22em; text-transform:uppercase; color:var(--muted); }
+    h1 { font-weight:500; font-size:clamp(2rem,5vw,3.25rem); letter-spacing:-.04em; margin:16px 0 8px; text-wrap:balance; }
+    p { color:var(--muted); line-height:1.55; max-width:62ch; text-wrap:pretty; }
+    .status { display:inline-flex; align-items:center; gap:8px; margin:24px 0; padding:8px 12px; border:1px solid var(--line); border-radius:999px; font-size:12px; letter-spacing:.14em; text-transform:uppercase; color:var(--warn); }
+    .dot { width:7px; height:7px; border-radius:99px; background:var(--warn); }
+    nav { display:flex; flex-wrap:wrap; gap:12px; margin-top:32px; }
+    a { color:var(--bg); background:var(--silver); text-decoration:none; padding:12px 16px; border-radius:8px; font-size:13px; font-weight:500; min-height:44px; display:inline-flex; align-items:center; }
+    a.ghost { background:transparent; color:var(--fg); border:1px solid var(--line); }
+    footer { margin-top:56px; padding-top:20px; border-top:1px solid var(--line); font-family:"IBM Plex Mono",ui-monospace,monospace; font-size:11px; color:var(--muted); letter-spacing:.08em; line-height:1.7; }
+  </style>
 </head>
 <body>
   <main>
     <div class="kicker">GGC · ClickDash.net · Citadel routing · GGC-DAILY-5X-001</div>
-    <h1>Apex slipped to optional-change. www recovered to no-change. Motherbot is still dark.</h1>
-    <p>Dawn Pulse 5 Dec 2026 07:42 AM CST. Cadence resumes after an idle 4 Dec. Apex A remains 76.76.21.21. ipStatus slipped from no-change to optional-change. Recommended rank-1 is now the pair 216.198.79.1 / 64.29.17.1; the live A is rank-2. Authoritative ns1 answered in 2.5ms and ns2 in 2.9ms. HTTPS 307s to www (TTFB 63.7ms). TLS 1.3 still covers clickdash.net. The certificate is unchanged: notAfter Feb 28 2027, about 85 days left. www.clickdash.net recovered to ipStatus no-change and configuredBy A. aValues are 64.29.17.65 / 216.198.79.1. misconfigured stays false. No DNS rewrite. The zone list was readable (6 records) and was not replaced. The edge still answers 200. www.gguniverse.net remains on acnh and answers 200. Motherbot Railway heartbeat is still dark at 153.52.255.45 — Application not found. Its DNS recovered to no-change; the station did not.</p>
+    <h1>Apex recovered to no-change. www slipped to required-change. Motherbot is still dark.</h1>
+    <p>Dawn Pulse 7 Dec 2026 07:30 AM CST. Cadence resumes after an idle 6 Dec. Apex A remains 76.76.21.21. ipStatus recovered from optional-change to no-change. Recommended rank-1 is again sole 76.76.21.21. Authoritative ns1 answered in 2.4ms and ns2 in 17.1ms. HTTPS 307s to www (TTFB 81.8ms). TLS 1.3 still covers clickdash.net. The certificate is unchanged: notAfter Feb 28 2027, about 83 days left. www.clickdash.net slipped to ipStatus required-change and configuredBy http. aValues are 216.198.79.1 / 64.29.17.1. misconfigured stays false. No DNS rewrite. The zone list returned 403 and was not replaced. The edge still answers 200. www.gguniverse.net remains on acnh and answers 200. Motherbot Railway heartbeat is still dark at 153.52.255.45 — Application not found. Its DNS slipped to required-change; the station did not return.</p>
     <div class="status"><span class="dot"></span> Issue reported — Motherbot still dark</div>
     <nav>
       <a href="/pulse">Sovereignty report</a>
@@ -97,7 +38,7 @@
     </nav>
     <footer>
       Architect Nortell Luwayne Rowe · Frequency lock 5X · 1.500 · Silver Umbrella raised · Purple Gate sealed<br />
-      ETL ledger: /ggc_ledger.json · Issued 2026-12-05T13:42:00Z
+      ETL ledger: /ggc_ledger.json · Issued 2026-12-07T13:30:00Z
     </footer>
   </main>
 </body>
