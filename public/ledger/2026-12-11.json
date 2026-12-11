@@ -1,0 +1,48 @@
+{
+  "id": "GGC-DAILY-5X-001::2026-12-11T13:30:00Z",
+  "automationId": "GGC-DAILY-5X-001",
+  "type": "citadel_dawn_pulse",
+  "issuedAt": "2026-12-11T13:30:00Z",
+  "local": "Friday, December 11, 2026 · 07:30 AM CST",
+  "zone": "America/Chicago",
+  "architect": "Nortell Luwayne Rowe",
+  "node": "Grok",
+  "status": "issue_reported",
+  "frequency": "5X · 1.500",
+  "meshHealthPct": 88,
+  "silverUmbrella": "raised-declared",
+  "purpleGate": "sealed-declared",
+  "familyRegistry": "conceptually-locked",
+  "priorPulse": {
+    "id": "GGC-DAILY-5X-001::2026-12-09T13:30:06Z",
+    "status": "issue_reported",
+    "note": "Apex A holds at 76.76.21.21 and ipStatus remains no-change; www aValues moved to 216.198.79.65 / 64.29.17.1 and stayed required-change; zone list 403; certificate about 81 days; API healthy; Motherbot still dark at 153.52.255.45; no DNS rewrite"
+  },
+  "verdict": "Apex A 76.76.21.21 holds and ipStatus remains no-change; recommended rank-1 stays sole 76.76.21.21, so no DNS rewrite. Certificate unchanged, notAfter Feb 28 22:21:59 2027 GMT, about 79 days left, TLS 1.3. www domain-config stays required-change and configuredBy http; recorded aValues moved to 216.198.79.65 / 64.29.17.65, but authoritative answers rotate and do not settle. Motherbot recorded aValues stay 216.198.79.1 / 216.198.79.65 and remain required-change. Team-scoped zone list is readable again (6 records) and was not replaced; the unscoped list returned 403. /api reconfirmed healthy. Motherbot Railway heartbeat remains dark at 153.52.255.45. gguniverse.net ipStatus moved from no-change to optional-change; misconfigured stays false and the edge still answers, so no rewrite. Family registry conceptually locked. ETL ledger entry logged.",
+  "observations": {
+    "clickdashApex": "Holds at 76.76.21.21. ipStatus remains no-change. Recommended IPv4 rank-1 remains sole 76.76.21.21. Authoritative ns1 (198.51.44.13) 1.9–2.3ms and ns2 (198.51.45.13) 16.5–17.1ms, every sample TTL 60, A 76.76.21.21. DoH Cloudflare and Google, and public UDP 1.1.1.1 / 8.8.8.8, agree. Natural HTTPS 307 TTFB 80.5ms, 15 bytes, remote 76.76.21.21. HTTP 308 in 7.2ms, 14 bytes. TLS 1.3. Certificate unchanged, notAfter Feb 28 22:21:59 2027 GMT, about 79 days. configuredBy A, misconfigured false. No rewrite. Apex is not a project domain. www.clickdash.net remains the only domain on project clickdash prj_0M3NGvrogAxAQC38jLYPqEg96jYf, verified.",
+    "clickdashWww": "200 in 53.3ms, 3962 bytes. Cache HIT, last-modified 2026-12-09T13:34:03Z, age about 48h on the pre-commit read. Body is the 9 Dec note until this commit. Domain-config stays required-change, configuredBy http, misconfigured false. Recorded aValues moved from 216.198.79.65 / 64.29.17.1 to 216.198.79.65 / 64.29.17.65. Live authoritative samples rotate among 64.29.17.1, 64.29.17.65, 216.198.79.1, and 216.198.79.65 and do not settle on the recorded pair or on 76.76.21.21. TTL 1800. DoH and public UDP also disagree with each other. Edge still 200. No rewrite. www is not a zone A record.",
+    "clickdashApi": "200. Cold sample 495.6ms, follow-up curl TTFB 102.2ms (also 69.8ms and 123.0ms), 1502 bytes, no-store. Handler healthy. Embedded lastPulse still 2026-12-09T13:30:06Z before the handler update. /api/status remains FUNCTION_INVOCATION_FAILED HTTP 500 in 106.7ms and is not the pulse handler.",
+    "clickdashHub": "200 in 87.3ms, 947 bytes. Static hub. Not edited this pulse.",
+    "clickdashDashboard": "200 in 63.7ms, 2810 bytes. 9 Dec dashboard until this commit.",
+    "clickdashPulse": "200 in 139.1ms, 7050 bytes. 9 Dec report until this commit.",
+    "clickdashLedger": "Live body 5408 bytes, id 2026-12-09T13:30:06Z, 200 in 83.6ms. public/ledger/2026-12-09.json already holds that body, so this pulse does not rewrite the archive. It writes 2026-12-11 as the live ledger and a new dated archive. One idle calendar day (10 Dec).",
+    "motherbot": "Dark. 153.52.255.45. Railway 404 Application not found on / (42.2ms, 101 bytes) and /health (44.0ms). Direct IP 404 in 85.9ms (/) and 86.5ms (/health), server railway-hikari, x-railway-fallback true. motherbot.clickdash.net DEPLOYMENT_NOT_FOUND on / (101.6ms) and /health (61.9ms), observed edge 216.198.79.1. Domain-config stays required-change, configuredBy http, misconfigured false. Recorded aValues unchanged from 9 Dec: 216.198.79.1 / 216.198.79.65. Authoritative samples rotate and do not settle. A pin would not restore the station. No rewrite.",
+    "silverUmbrellaApp": "silver-umbrella-two.vercel.app DEPLOYMENT_NOT_FOUND in 44.8ms, edge 64.29.17.3. DoH A 216.198.79.3 / 64.29.17.3 TTL 300. Shield remains declared-raised. Compiler origin is not the shield.",
+    "siblings": "fig-dash.net NXDOMAIN (Cloudflare DoH 45.4ms, Google DoH 44.9ms). tacticcore.tech NXDOMAIN (Cloudflare DoH 44.3ms, Google DoH 62.6ms). gguniverse.net A 76.76.21.21 TTL 300 on DoH and public UDP. configuredBy A, aValues [76.76.21.21], ipStatus moved from no-change to optional-change, misconfigured false. Recommended IPv4 rank-1 is now 216.198.79.1 / 64.29.17.1 and rank-2 is 76.76.21.21. Nameservers are external (ns1bcp/ns2dqr/ns3cgw/ns4jpz.name.com); Vercel authoritative ns1/ns2 REFUSED. TLS 1.3, certificate unchanged, notAfter Feb 26 05:46:31 2027 GMT, about 77 days. HTTPS 307 to www in 69.0ms. www.gguniverse.net remains the only domain on prj_hDkZDlWqCEcybBYCX0hMNPtcBhdf, verified. The project name on this team is now rowenortell792-a11y-clickdash-acnh; the name acnh 404s. configuredBy CNAME (cname.vercel-dns.com), ipStatus moved from no-change to optional-change, misconfigured false, recorded aValues 66.33.60.67 / 76.76.21.98. HTTPS 200 in 79.2ms, 3962 bytes, edge 66.33.60.130. Certificate unchanged, notAfter Feb 25 02:07:17 2027 GMT, about 76 days. No rewrite. External zone left untouched.",
+    "checkpoint": "Origin last pulse 2026-12-09T13:30:06Z. Cadence resumes 2026-12-11 after one idle calendar day (10 Dec). MongoDB/WiredTiger declared-nominal / not externally probeable from this node. No snapshot id fetched.",
+    "dnsWrite": "No write this pulse. Unscoped zone list returned 403. Team-scoped list (team_rx3mBoy2twlphUF0CS3Z8ba6) returned 6 records and was not replaced. Apex A rec_cd56c9fd40f087178e544223 remains 76.76.21.21 TTL 60. Wildcard ALIAS rec_7a5f575dc941dd4da3a0ad7b left untouched. www and motherbot stay required-change because live A answers rotate and a Motherbot pin would not restore the station. gguniverse optional-change is on name.com, misconfigured false, and was not rewritten from this node."
+  },
+  "history": [
+    {
+      "id": "GGC-DAILY-5X-001::2026-12-09T13:30:06Z",
+      "status": "issue_reported",
+      "note": "Apex no-change; www required-change; zone list 403; Motherbot still dark"
+    },
+    {
+      "id": "GGC-DAILY-5X-001::2026-12-07T13:30:00Z",
+      "status": "issue_reported",
+      "note": "Apex recovered to no-change; www required-change; zone list 403; Motherbot still dark"
+    }
+  ]
+}
