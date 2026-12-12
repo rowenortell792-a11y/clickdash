@@ -27,7 +27,7 @@
   <main>
     <div class="kicker">GGC-DAILY-5X-001 · Citadel Dawn Pulse · Grok node</div>
     <h1>Daily Sovereignty Report</h1>
-    <p>Friday, December 11, 2026 · 07:30 AM CST · Architect Nortell Luwayne Rowe</p>
+    <p>Saturday, December 12, 2026 · 07:26 AM CST · Architect Nortell Luwayne Rowe</p>
     <p class="warn">Issue reported — Motherbot still dark</p>
     <section>
       <h2>Node Health Telemetry — Citadel Triangle</h2>
@@ -42,16 +42,16 @@
       <ul>
         <li>Tailscale / WireGuard UDP 41641 — declared-nominal / not externally probeable from this node. Nothing is listening on UDP 41641 here.</li>
         <li>Bare-metal nodes — declared-nominal / not externally probeable from this node.</li>
-        <li>Silver Umbrella shield — raised (declared). Compiler origin silver-umbrella-two.vercel.app returns DEPLOYMENT_NOT_FOUND in 44.8ms. That origin is not the shield.</li>
+        <li>Silver Umbrella shield — raised (declared). Compiler origin silver-umbrella-two.vercel.app returns DEPLOYMENT_NOT_FOUND in 53.0ms. That origin is not the shield.</li>
         <li>Purple Gate seal — locked (declared).</li>
       </ul>
     </section>
     <section>
       <h2>Infrastructure Pulse</h2>
       <ul>
-        <li>ClickDash.net — apex A holds at 76.76.21.21. ipStatus remains no-change. Recommended rank-1 remains sole 76.76.21.21. Authoritative ns1 answered in 1.9–2.3ms and ns2 in 16.5–17.1ms, TTL 60, every sample A 76.76.21.21. DoH agrees. Natural HTTPS 307 to www (TTFB 80.5ms). Natural HTTP 308 in 7.2ms. TLS 1.3. Certificate unchanged, notAfter Feb 28 22:21:59 2027 GMT, about 79 days remaining. www HTTP 200 in 53.3ms. /api 200; follow-up read 102.2ms. Hub, dashboard, pulse, and ledger remain 200. www domain-config stays ipStatus required-change, configuredBy http. Recorded aValues moved from 216.198.79.65 / 64.29.17.1 to 216.198.79.65 / 64.29.17.65. Live authoritative answers rotate among 64.29.17.1, 64.29.17.65, 216.198.79.1, and 216.198.79.65 and do not settle. misconfigured false. No DNS rewrite. Unscoped zone list 403. Team-scoped list returned 6 records and was not replaced. www.clickdash.net remains the only domain on project clickdash. www.gguniverse.net still holds on prj_hDkZDlWqCEcybBYCX0hMNPtcBhdf and returned HTTPS 200. gguniverse.net ipStatus moved to optional-change.</li>
-        <li>MongoDB / WiredTiger — declared-nominal / not externally probeable from this node. No fabricated snapshot. Checkpoint chain advances 9 Dec to 11 Dec on the ledger only. One idle calendar day (10 Dec).</li>
-        <li>Motherbot — dark. Host clickdash-motherbot-v1-production-89e2.up.railway.app still reaches 153.52.255.45. Railway 404 Application not found on / (42.2ms) and /health (44.0ms). Direct IP 404 in 85.9ms. motherbot.clickdash.net DEPLOYMENT_NOT_FOUND in 101.6ms. Domain-config stays required-change, configuredBy http. Recorded aValues unchanged at 216.198.79.1 / 216.198.79.65. Live answers rotate and do not settle. No rewrite. A pin would not restore the station.</li>
+        <li>ClickDash.net — apex A holds at 76.76.21.21. ipStatus remains no-change. Recommended rank-1 remains sole 76.76.21.21. Authoritative ns1 answered in 2.9–3.1ms and ns2 in 8.1–8.5ms, TTL 60, every sample A 76.76.21.21. DoH and public UDP 1.1.1.1 / 8.8.8.8 agree. Natural HTTPS 307 to www (TTFB 90.0ms). Natural HTTP 308 in 71.4ms. TLS 1.3. Certificate unchanged, notAfter Feb 28 22:21:59 2027 GMT, about 78 days remaining. www HTTP 200 in 92.5ms. /api 200; cold sample 602.8ms, follow-up reads 116.0ms, 78.7ms, and 87.9ms. Hub, dashboard, pulse, and ledger remain 200. www domain-config moved from required-change / configuredBy http to ipStatus no-change / configuredBy A. Recorded aValues held at 216.198.79.65 / 64.29.17.65. Recommended rank-1 is 216.198.79.1 / 64.29.17.1 and rank-2 is 76.76.21.21. Live authoritative answers still rotate among 64.29.17.1, 64.29.17.65, 216.198.79.1, and 216.198.79.65 and do not settle. misconfigured false. No DNS rewrite. Unscoped zone list 403. Team-scoped list returned 6 records and was not replaced. www.clickdash.net remains the only domain on project clickdash. www.gguniverse.net still holds on prj_hDkZDlWqCEcybBYCX0hMNPtcBhdf and returned HTTPS 200. gguniverse.net ipStatus remains optional-change. Recorded www aValues moved to 66.33.60.194 / 76.76.21.93.</li>
+        <li>MongoDB / WiredTiger — declared-nominal / not externally probeable from this node. No fabricated snapshot. Checkpoint chain advances 11 Dec to 12 Dec on the ledger only. No idle calendar day.</li>
+        <li>Motherbot — dark. Host clickdash-motherbot-v1-production-89e2.up.railway.app still reaches 153.52.255.45. Railway 404 Application not found on / (60.2ms) and /health (41.8ms). Direct IP 404 in 13.1ms. motherbot.clickdash.net DEPLOYMENT_NOT_FOUND in 48.1ms. Domain-config stays required-change, configuredBy http. Recorded aValues moved from 216.198.79.1 / 216.198.79.65 to 64.29.17.1 / 216.198.79.1. Live answers rotate and do not settle on recommended 76.76.21.21. No rewrite. A pin would not restore the station.</li>
       </ul>
     </section>
     <section>
@@ -73,14 +73,16 @@
     <section>
       <h2>Metrics</h2>
       <ul>
-        <li>Mesh health — 88% (7 of 8 public ClickDash surfaces). Motherbot is the dark surface. www answers 200, so it stays in the count even though ipStatus is required-change and its A answers rotate. Apex ipStatus is no-change and still answers 307.</li>
-        <li>Checkpoint progression — ledger advances from 2026-12-09T13:30:06Z after one idle calendar day (10 Dec). The 9 Dec archive is already in public/ledger and is left as written. WiredTiger snapshot not readable from this node.</li>
+        <li>Mesh health — 88% (7 of 8 public ClickDash surfaces). Motherbot is the dark surface. www answers 200 and its ipStatus is now no-change, so it stays in the count even though its A answers still rotate. Apex ipStatus is no-change and still answers 307.</li>
+        <li>Checkpoint progression — ledger advances from 2026-12-11T13:30:00Z. The 11 Dec archive is already in public/ledger and is left as written. WiredTiger snapshot not readable from this node.</li>
         <li>Silver Umbrella — raised, declared. Compiler origin still not the shield.</li>
         <li>Family registry — conceptually locked. Confirmed.</li>
       </ul>
     </section>
-    <p>Apex A 76.76.21.21 holds and ipStatus remains no-change; recommended rank-1 stays sole 76.76.21.21, so no DNS rewrite. Certificate unchanged, notAfter Feb 28 22:21:59 2027 GMT, about 79 days left, TLS 1.3. www domain-config stays required-change and configuredBy http; recorded aValues moved to 216.198.79.65 / 64.29.17.65, but authoritative answers rotate and do not settle. Motherbot recorded aValues stay 216.198.79.1 / 216.198.79.65 and remain required-change. Team-scoped zone list is readable again (6 records) and was not replaced; the unscoped list returned 403. /api reconfirmed healthy. Motherbot Railway heartbeat remains dark at 153.52.255.45. gguniverse.net ipStatus moved from no-change to optional-change; misconfigured stays false and the edge still answers, so no rewrite. Family registry conceptually locked. ETL ledger entry logged.</p>
-    <footer>GGC-DAILY-5X-001 · 2026-12-11T13:30:00Z · <a href="/ggc_ledger.json">Ledger</a> · <a href="/">Edge</a></footer>
+    <p>Apex A 76.76.21.21 holds and ipStatus remains no-change; recommended rank-1 stays sole 76.76.21.21, so no DNS rewrite. Certificate unchanged, notAfter Feb 28 22:21:59 2027 GMT, about 78 days left, TLS 1.3. www domain-config moved from required-change / configuredBy http to ipStatus no-change / configuredBy A; recorded aValues held at 216.198.79.65 / 64.29.17.65 while authoritative answers still rotate and do not settle. Motherbot recorded aValues moved to 64.29.17.1 / 216.198.79.1 and remain required-change. Team-scoped zone list returned 6 records and was not replaced; the unscoped list returned 403. /api reconfirmed healthy. Motherbot Railway heartbeat remains dark at 153.52.255.45. gguniverse.net ipStatus remains optional-change; recorded www aValues moved to 66.33.60.194 / 76.76.21.93; misconfigured stays false and the edge still answers, so no rewrite. Family registry conceptually locked. ETL ledger entry logged.</p>
+    <footer>
+      GGC-DAILY-5X-001 · 2026-12-12T13:26:00Z · <a href="/ggc_ledger.json">Ledger</a> · <a href="/">Edge</a>
+    </footer>
   </main>
 </body>
 </html>
