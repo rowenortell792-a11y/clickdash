@@ -1,10 +1,10 @@
 /**
  * GGC ClickDash pulse — Vercel serverless handler.
- * Reconfirmed on GGC-DAILY-5X-001 (2026-12-14).
+ * Reconfirmed on GGC-DAILY-5X-001 (2026-12-15).
  * Apex A holds at 76.76.21.21. ipStatus remains no-change; no rewrite.
  * Unscoped zone list 403. Team-scoped list readable (6 records) and not replaced.
- * Certificate unchanged, about 76 days left.
- * www stays no-change / configuredBy A; recorded aValues moved.
+ * Certificate unchanged, about 75 days left.
+ * www stays no-change / configuredBy A; recorded aValues moved back.
  * Motherbot aValues moved and stay required-change. Station still dark.
  */
 module.exports = function handler(req, res) {
@@ -22,7 +22,7 @@ module.exports = function handler(req, res) {
     governance: "CITADEL_DAWN_PULSE",
     matrix_constant: "5X·1.500",
     frequency: "5X · 1.500",
-    lastPulse: "2026-12-14T13:35:00Z",
+    lastPulse: "2026-12-15T13:32:00Z",
     meshHealthPct: 88,
     silverUmbrella: "raised-declared",
     purpleGate: "sealed-declared",
@@ -30,12 +30,12 @@ module.exports = function handler(req, res) {
     apex: {
       address: "76.76.21.21",
       tls: "ok",
-      note: "Apex A holds at 76.76.21.21. No rewrite this pulse. Unscoped zone list 403. Team-scoped list returned 6 records and was not replaced. Natural HTTPS 307 to www (TTFB 82.1ms). Natural HTTP 308 to https in 9.2ms. Certificate unchanged, notAfter Feb 28 2027, about 76 days left. ipStatus no-change. misconfigured false. Recommended rank-1 remains sole 76.76.21.21. www stays ipStatus no-change, configuredBy A; recorded aValues moved to 216.198.79.1 / 216.198.79.65. Live authoritative answers rotate and do not settle. Edge still 200. No www rewrite."
+      note: "Apex A holds at 76.76.21.21. No rewrite this pulse. Unscoped zone list 403. Team-scoped list returned 6 records and was not replaced. Natural HTTPS 307 to www (TTFB 106.7ms). Natural HTTP 308 to https in 51.4ms. Certificate unchanged, notAfter Feb 28 2027, about 75 days left. ipStatus no-change. misconfigured false. Recommended rank-1 remains sole 76.76.21.21. www stays ipStatus no-change, configuredBy A; recorded aValues moved back to 216.198.79.1 / 64.29.17.65. Live authoritative answers rotate and do not settle. Edge still 200. No www rewrite."
     },
     motherbot: {
       host: "clickdash-motherbot-v1-production-89e2.up.railway.app",
       heartbeat: "dark",
-      note: "Still reaches 153.52.255.45. Railway 404 Application not found on / (35.5ms) and /health (28.5ms). Direct IP 404 in 13.9ms. motherbot.clickdash.net DEPLOYMENT_NOT_FOUND in 87.4ms, edge 64.29.17.1. Domain-config stays required-change, configuredBy http. Recorded aValues moved to 216.198.79.65 / 64.29.17.65. Live answers rotate and do not settle on recommended 76.76.21.21. A pin would not restore the station."
+      note: "Still reaches 153.52.255.45. Railway 404 Application not found on / (61.9ms) and /health (44.4ms). Direct IP 404 in 91.0ms. motherbot.clickdash.net DEPLOYMENT_NOT_FOUND in 62.4ms, edge 216.198.79.65. Domain-config stays required-change, configuredBy http. Recorded aValues moved to 64.29.17.1 / 216.198.79.1. Live answers rotate and do not settle on recommended 76.76.21.21. A pin would not restore the station."
     },
     architect: "Nortell Luwayne Rowe",
     issuedBy: "Grok node · Citadel Triangle",
