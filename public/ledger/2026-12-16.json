@@ -1,0 +1,53 @@
+{
+  "id": "GGC-DAILY-5X-001::2026-12-16T13:34:00Z",
+  "automationId": "GGC-DAILY-5X-001",
+  "type": "citadel_dawn_pulse",
+  "issuedAt": "2026-12-16T13:34:00Z",
+  "local": "Wednesday, December 16, 2026 \u00b7 07:34 AM CST",
+  "zone": "America/Chicago",
+  "architect": "Nortell Luwayne Rowe",
+  "node": "Grok",
+  "status": "issue_reported",
+  "frequency": "5X \u00b7 1.500",
+  "meshHealthPct": 88,
+  "silverUmbrella": "raised-declared",
+  "purpleGate": "sealed-declared",
+  "familyRegistry": "conceptually-locked",
+  "priorPulse": {
+    "id": "GGC-DAILY-5X-001::2026-12-15T13:32:00Z",
+    "status": "issue_reported",
+    "note": "Apex A holds at 76.76.21.21 and ipStatus remains no-change; www aValues moved back to 216.198.79.1 / 64.29.17.65 and stayed no-change; team zone list readable (6) and not replaced; certificate about 75 days; API healthy; Motherbot still dark at 153.52.255.45 with aValues 64.29.17.1 / 216.198.79.1; gguniverse www aValues 76.76.21.123 / 66.33.60.35; no DNS rewrite"
+  },
+  "verdict": "Apex A 76.76.21.21 holds and ipStatus remains no-change; recommended rank-1 stays sole 76.76.21.21, so no DNS rewrite. Certificate unchanged, notAfter Feb 28 22:21:59 2027 GMT, about 74 days left, TLS 1.3. www recorded aValues held at 216.198.79.1 / 64.29.17.65 while ipStatus stays no-change and configuredBy A; authoritative answers still rotate and do not settle. Motherbot recorded aValues moved from 64.29.17.1 / 216.198.79.1 back to 64.29.17.65 / 216.198.79.65 and remain required-change. Team-scoped zone list returned 6 records and was not replaced; the unscoped list returned 403. /api reconfirmed healthy. Motherbot Railway heartbeat remains dark at 153.52.255.45. gguniverse.net ipStatus remains optional-change; recorded www aValues moved from 76.76.21.123 / 66.33.60.35 to 66.33.60.130 / 76.76.21.61; live answers still disagree with that pair and with each other; misconfigured stays false and the edge still answers, so no rewrite. Family registry conceptually locked. ETL ledger entry logged.",
+  "observations": {
+    "clickdashApex": "Holds at 76.76.21.21. ipStatus remains no-change. Recommended IPv4 rank-1 remains sole 76.76.21.21. Authoritative ns1 (198.51.44.13) 2.6\u20132.8ms and ns2 (198.51.45.13) 7.8\u20138.2ms, every sample TTL 60, A 76.76.21.21. DoH Cloudflare and Google, and public UDP 1.1.1.1 / 8.8.8.8, agree. Natural HTTPS 307 TTFB 67.9ms, 15 bytes, remote 76.76.21.21. HTTP 308 in 8.4ms, 14 bytes. TLS 1.3. Certificate unchanged, notAfter Feb 28 22:21:59 2027 GMT, about 74 days. configuredBy A, aValues [76.76.21.21], misconfigured false. No rewrite. Apex is not a project domain. www.clickdash.net remains the only domain on project clickdash prj_0M3NGvrogAxAQC38jLYPqEg96jYf, verified.",
+    "clickdashWww": "200 in 56.0ms, 4194 bytes, edge 64.29.17.65. Body is the 15 Dec note until this commit. Domain-config stays ipStatus no-change / configuredBy A, misconfigured false. Recorded aValues held at 216.198.79.1 / 64.29.17.65. Recommended IPv4 rank-1 is 216.198.79.1 / 64.29.17.1 and rank-2 is 76.76.21.21. Live authoritative samples still rotate among 64.29.17.1, 64.29.17.65, 216.198.79.1, and 216.198.79.65 and do not settle. TTL 1800. Public UDP 1.1.1.1 returned 216.198.79.1 / 64.29.17.1 then 216.198.79.65 / 64.29.17.1. Public UDP 8.8.8.8 returned the recorded pair, then 216.198.79.1 / 64.29.17.1. Cloudflare DoH returned 216.198.79.1 / 64.29.17.1. Google DoH returned 216.198.79.65 / 216.198.79.1. Neither resolver pair matches the recorded pair. Edge still 200. No rewrite. www is not a zone A record.",
+    "clickdashApi": "200. Cold sample 599.7ms, follow-up reads 72.3ms, 76.6ms, 285.7ms, and 112.6ms, 1618 bytes, no-store. Handler healthy. Embedded lastPulse still 2026-12-15T13:32:00Z before the handler update. /api/status remains FUNCTION_INVOCATION_FAILED HTTP 500 in 707.1ms then 69.4ms and is not the pulse handler.",
+    "clickdashHub": "200 in 71.2ms, 947 bytes. Static hub. Not edited this pulse.",
+    "clickdashDashboard": "200 in 46.1ms, 2837 bytes. Still the 14 Dec card until this commit. Updated this pulse to the 16 Dec readings.",
+    "clickdashPulse": "200 in 86.5ms, 8730 bytes. 15 Dec report until this commit.",
+    "clickdashLedger": "Live body 8027 bytes, id 2026-12-15T13:32:00Z, 200 in 195.4ms. public/ledger/2026-12-15.json already holds that body, so this pulse does not rewrite the archive. It writes 2026-12-16 as the live ledger and a new dated archive. No idle calendar day.",
+    "motherbot": "Dark. 153.52.255.45. Railway 404 Application not found on / (61.7ms, 101 bytes) and /health (41.3ms). Direct IP 404 in 13.7ms (/) and 14.7ms (/health), server railway-hikari, x-railway-fallback true. motherbot.clickdash.net DEPLOYMENT_NOT_FOUND on / (41.6ms, 107 bytes, edge 64.29.17.1) and /health (43.3ms, same edge). Domain-config stays required-change, configuredBy http, misconfigured false. Recorded aValues moved from 64.29.17.1 / 216.198.79.1 back to 64.29.17.65 / 216.198.79.65. Recommended rank-1 remains sole 76.76.21.21. Authoritative samples rotate and do not settle. A pin would not restore the station. No rewrite.",
+    "silverUmbrellaApp": "silver-umbrella-two.vercel.app DEPLOYMENT_NOT_FOUND in 64.5ms, 107 bytes, edge 64.29.17.67. Cloudflare DoH A 216.198.79.131 / 64.29.17.131 TTL 300. Google DoH A 216.198.79.195 / 64.29.17.195 TTL 300. Public UDP 1.1.1.1 returned 216.198.79.3 / 64.29.17.3 on both samples. Public UDP 8.8.8.8 returned 216.198.79.131 / 64.29.17.131 then 64.29.17.3 / 216.198.79.3. Answers still rotate. Shield remains declared-raised. Compiler origin is not the shield.",
+    "siblings": "fig-dash.net NXDOMAIN (Cloudflare UDP 9.8ms and 5.2ms, Google UDP 6.1ms and 7.0ms). tacticcore.tech NXDOMAIN (Cloudflare UDP 19.4ms and 6.1ms, Google UDP 5.4ms and 1.7ms). gguniverse.net A 76.76.21.21 TTL 300 on DoH and public UDP. configuredBy A, aValues [76.76.21.21], ipStatus remains optional-change, misconfigured false. Recommended IPv4 rank-1 is 216.198.79.1 / 64.29.17.1 and rank-2 is 76.76.21.21. Nameservers are external (ns1bcp/ns2dqr/ns3cgw/ns4jpz.name.com); Vercel authoritative ns1/ns2 REFUSED (rcode 5) in 2.1\u20132.6ms and 7.3\u20137.4ms. TLS 1.3, certificate unchanged, notAfter Feb 26 05:46:31 2027 GMT, about 72 days. HTTPS 307 to www in 87.1ms, 15 bytes, remote 76.76.21.21. www.gguniverse.net remains the only domain on prj_hDkZDlWqCEcybBYCX0hMNPtcBhdf, verified. configuredBy CNAME (cname.vercel-dns.com), ipStatus remains optional-change, misconfigured false. Recorded aValues moved from 76.76.21.123 / 66.33.60.35 to 66.33.60.130 / 76.76.21.61. Cloudflare DoH still returned the prior pair. Google DoH returned the new recorded pair. Public UDP does not settle on either pair. HTTPS 200 in 79.2ms, 4194 bytes, edge 76.76.21.98. Certificate unchanged, notAfter Feb 25 02:07:17 2027 GMT, about 71 days. No rewrite. External zone left untouched.",
+    "checkpoint": "Origin last pulse 2026-12-15T13:32:00Z. Cadence continues 2026-12-16 with no idle calendar day. MongoDB/WiredTiger declared-nominal / not externally probeable from this node. No snapshot id fetched.",
+    "dnsWrite": "No write this pulse. Unscoped zone list returned 403. Team-scoped list (team_rx3mBoy2twlphUF0CS3Z8ba6) returned 6 records and was not replaced. Apex A rec_cd56c9fd40f087178e544223 remains 76.76.21.21 TTL 60. Wildcard ALIAS rec_7a5f575dc941dd4da3a0ad7b left untouched. www ipStatus is no-change and recorded aValues did not move, so it was not rewritten even though live A answers rotate. motherbot stays required-change because live A answers rotate and a pin would not restore the station; recorded aValues moved back and were not pinned. gguniverse optional-change is on name.com, misconfigured false, recorded www aValues moved, and was not rewritten from this node."
+  },
+  "history": [
+    {
+      "id": "GGC-DAILY-5X-001::2026-12-15T13:32:00Z",
+      "status": "issue_reported",
+      "note": "Apex no-change; www aValues moved back and stayed no-change; team zone list 6; Motherbot still dark"
+    },
+    {
+      "id": "GGC-DAILY-5X-001::2026-12-14T13:35:00Z",
+      "status": "issue_reported",
+      "note": "Apex no-change; www aValues moved and stayed no-change; team zone list 6; Motherbot still dark"
+    },
+    {
+      "id": "GGC-DAILY-5X-001::2026-12-13T13:28:00Z",
+      "status": "issue_reported",
+      "note": "Apex no-change; www aValues moved and stayed no-change; team zone list 6; Motherbot still dark"
+    }
+  ]
+}
