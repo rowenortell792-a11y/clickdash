@@ -30,7 +30,7 @@
   <main>
     <div class="kicker">GGC-DAILY-5X-001 · Citadel Dawn Pulse · Grok node</div>
     <h1>Daily Sovereignty Report</h1>
-    <p>Thursday, December 31, 2026 · 7:28 AM CST · Architect Nortell Luwayne Rowe</p>
+    <p>Friday, January 1, 2027 · 7:33 AM CST · Architect Nortell Luwayne Rowe</p>
     <p class="warn">⚠️ Issue reported — Motherbot still dark</p>
 
     <section>
@@ -55,10 +55,10 @@
     <section>
       <h2>Infrastructure Pulse</h2>
       <ul>
-        <li>ClickDash.net — apex A holds at 76.76.21.21. ipStatus remains no-change. Recommended IPv4 rank-1 remains sole 76.76.21.21. HTTPS 307 TTFB 62.5ms then 61.6ms. HTTP 308 TTFB 19.8ms then 13.7ms. Certificate unchanged, about 59 days. Team-scoped zone list returned 6 records and was not replaced. Unscoped list 403. No rewrite.</li>
-        <li>www.clickdash.net — domain-config this read stays configuredBy A and ipStatus no-change, but recorded aValues moved from 64.29.17.1 / 64.29.17.65 to 64.29.17.65 / 216.198.79.65. www is not a zone A record. Resolver did not settle. Edge 64.29.17.1 answered 200 in the TTFB window. Not pinned.</li>
-        <li>MongoDB / WiredTiger — declared-nominal / not externally probeable from this node. No fabricated snapshot. Checkpoint chain advances from 2026-12-30T13:37:00Z. No idle day.</li>
-        <li>Motherbot — still dark. Railway host 153.52.255.45 returns Application not found on / and /health. motherbot.clickdash.net DEPLOYMENT_NOT_FOUND. Domain-config stays required-change. Recorded aValues moved again to 216.198.79.65 / 64.29.17.1. A pin would not restore the station.</li>
+        <li>ClickDash.net — apex A holds at 76.76.21.21. ipStatus remains no-change. Recommended IPv4 rank-1 remains sole 76.76.21.21. HTTPS 307 TTFB 82.0ms then 64.5ms. HTTP 308 TTFB 14.1ms then 12.6ms. Certificate unchanged, about 58 days. Team-scoped zone list opened at 6 records. Unscoped list 403. Apex was not rewritten.</li>
+        <li>www.clickdash.net — opened configuredBy http, ipStatus required-change, recorded aValues 64.29.17.65 / 64.29.17.1. This pulse wrote A rec_a5ce0c9014d73e8467322a2a to 76.76.21.21. Post-write ipStatus is optional-change. The flipped optional pair was not applied. Edge answered 200 on 76.76.21.21.</li>
+        <li>MongoDB / WiredTiger — declared-nominal / not externally probeable from this node. No fabricated snapshot. Checkpoint chain advances from 2026-12-31T13:28:00Z. No idle day.</li>
+        <li>Motherbot — still dark. Railway host 153.52.255.45 returns Application not found on / and /health. motherbot.clickdash.net DEPLOYMENT_NOT_FOUND. Domain-config stays required-change. Recorded aValues moved again and did not settle. No motherbot record was created. A pin would not restore the station.</li>
       </ul>
     </section>
 
@@ -66,7 +66,7 @@
       <h2>Satellite & Frequency</h2>
       <ul>
         <li>Public backhaul only from this node. Private mesh backhaul not probeable.</li>
-        <li>Lock frequency 5X · 1.500. Phase alignment holds on the America/Chicago dawn slot, 7:28 AM CST.</li>
+        <li>Lock frequency 5X · 1.500. Phase alignment holds on the America/Chicago dawn slot, 7:33 AM CST.</li>
       </ul>
     </section>
 
@@ -79,15 +79,15 @@
       <h2>Metrics</h2>
       <ul>
         <li>Mesh health 88% — 7 of 8 public ClickDash surfaces answer. /api/status remains HTTP 500.</li>
-        <li>Checkpoint progression — one ledger entry, 2026-12-31. The 30 Dec archive is left as written.</li>
+        <li>Checkpoint progression — one ledger entry, 2027-01-01. The 31 Dec archive is left as written.</li>
         <li>Silver Umbrella — raised, declared.</li>
         <li>Family registry — conceptually locked, confirmed.</li>
       </ul>
     </section>
 
-    <p>Issue stands. Motherbot heartbeat remains dark at 153.52.255.45. ClickDash apex holds at 76.76.21.21 with ipStatus no-change. WWW recorded aValues moved and stay no-change. Seven of eight public surfaces answer. /api/status is still FUNCTION_INVOCATION_FAILED and was not repaired. No DNS rewrite. ETL ledger entry logged.</p>
+    <p>Issue stands. Motherbot heartbeat remains dark at 153.52.255.45. WWW required-change was cleared by A rec_a5ce0c9014d73e8467322a2a to 76.76.21.21; post-write ipStatus is optional-change and the edge answers 200. Apex holds no-change. Seven of eight public surfaces answer. /api/status is still FUNCTION_INVOCATION_FAILED and was not repaired. ETL ledger entry logged.</p>
     <p><a href="/dashboard">Dashboard</a> · <a href="/ggc_ledger.json">ETL ledger</a></p>
-    <footer>GGC-DAILY-5X-001 · 2026-12-31T13:28:00Z · Grok node · no DNS rewrite</footer>
+    <footer>GGC-DAILY-5X-001 · 2027-01-01T13:33:00Z · Grok node · www A pinned · motherbot not pinned</footer>
   </main>
 </body>
 </html>
